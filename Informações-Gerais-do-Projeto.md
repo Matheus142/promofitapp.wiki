@@ -1,3 +1,7 @@
+![](https://github.com/Matheus142/promofitapp/blob/main/assets/images/logo_aplictivo.png)
+
+
+
 ## Visão Geral do projeto
 
 Aplicativo interativo desenvolvido para Android para informações a respeito de ofertas relacionadas a produtos voltados para quem pratica exercícios físicos, sendo esses produtos baseados na categoria de suplementação.
