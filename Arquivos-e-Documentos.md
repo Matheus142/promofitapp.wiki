@@ -13,11 +13,18 @@
 
 - A ligação Offer *-- Category representa o relacionamento de agregação entre as classes Offer e Category,pois uma oferta pode existir sem estar associada a uma categoria.
 
+## Diagrama de Fluxo
 
-## Diagrama C4 - Visão Geral
+![](https://github.com/Matheus142/promofitapp/blob/main/2023-12-12%2012%2014%2031.png)
+
+## Diagrama de Casos de uso
+
+![](https://github.com/Matheus142/promofitapp/blob/main/diagmra.png)
+
+## Diagrama C4 - Container
 
 ![](https://github.com/Matheus142/promofitapp/blob/main/c4visaogeral.png)
 
-## Diagrama c4 - Container
+## Diagrama c4 -Contexto do Sistema
 
 ![](https://github.com/Matheus142/promofitapp/blob/main/c4geral.png)
